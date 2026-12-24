@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>隐私政策 · Privacy Policy — 八段锦 · 腕上跟练</title>
+  <style>
+    :root {
+      --bg: #F8F5EF;
+      --surface: #FFFFFF;
+      --surface-soft: #F3EDE2;
+      --ink: #211A14;
+      --ink-secondary: #53483E;
+      --ink-muted: #7C7064;
+      --gold: #A67C3E;
+      --gold-soft: #E8D9BF;
+      --sage: #3D6B4B;
+      --sage-bg: #EEF4EF;
+      --border: #E6DDD0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB",
+                   "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      padding: 32px 16px 64px;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    .header {
+      background: var(--ink);
+      color: #F4EFE6;
+      border-radius: 18px;
+      padding: 36px 32px 30px;
+      margin-bottom: 24px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .header::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 88% 20%, rgba(226, 185, 123, 0.22), transparent 55%);
+      pointer-events: none;
+    }
+
+    .brand-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .brand-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: rgba(226, 185, 123, 0.14);
+      border: 1px solid rgba(226, 185, 123, 0.36);
+      color: #E2B97B;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+    }
+
+    .brand-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #E2B97B;
+    }
+
+    .lang-nav {
+      display: inline-flex;
+      gap: 8px;
+    }
+
+    .lang-nav a {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      color: #E2B97B;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      border: 1px solid rgba(226, 185, 123, 0.34);
+      background: rgba(255, 255, 255, 0.04);
+      transition: background 0.15s ease;
+    }
+
+    .lang-nav a:hover {
+      background: rgba(226, 185, 123, 0.18);
+    }
+
+    .header h1 {
+      font-size: 28px;
+      font-weight: 700;
+      line-height: 1.3;
+      letter-spacing: 0.01em;
+      margin-bottom: 8px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .header .subtitle {
+      color: #C8C0B4;
+      font-size: 15px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .summary-strip {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .summary-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+    }
+
+    .summary-label {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--sage);
+      background: var(--sage-bg);
+      padding: 2px 9px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+
+    .summary-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+
+    .summary-desc {
+      font-size: 13px;
+      color: var(--ink-secondary);
+      line-height: 1.55;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px;
+      margin-bottom: 24px;
+    }
+
+    .section-tag {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--gold);
+      background: var(--surface-soft);
+      border: 1px solid var(--gold-soft);
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .card h2 {
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+
+    .meta {
+      font-size: 13px;
+      color: var(--ink-muted);
+      margin-bottom: 22px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .card h3 {
+      font-size: 16.5px;
+      font-weight: 700;
+      color: var(--ink);
+      margin: 22px 0 8px;
+    }
+
+    .card p {
+      color: var(--ink-secondary);
+      font-size: 15px;
+      margin-bottom: 10px;
+    }
+
+    .card ul {
+      margin: 8px 0 12px 20px;
+      color: var(--ink-secondary);
+      font-size: 15px;
+    }
+
+    .card li {
+      margin-bottom: 6px;
+    }
+
+    .card strong {
+      color: var(--ink);
+    }
+
+    .callout {
+      background: var(--surface-soft);
+      border-left: 3.5px solid var(--gold);
+      border-radius: 0 10px 10px 0;
+      padding: 14px 16px;
+      margin: 14px 0;
+      font-size: 14.5px;
+      color: var(--ink);
+    }
+
+    .contact-box {
+      display: inline-block;
+      margin-top: 4px;
+      padding: 6px 12px;
+      border-radius: 8px;
+      background: var(--surface-soft);
+      border: 1px solid var(--gold-soft);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 14px;
+      color: var(--ink);
+      word-break: break-all;
+    }
+
+    .footer {
+      text-align: center;
+      color: var(--ink-muted);
+      font-size: 13px;
+      padding-top: 8px;
+    }
+
+    @media (max-width: 640px) {
+      body {
+        padding: 16px 12px 44px;
+      }
+
+      .header {
+        padding: 26px 20px 22px;
+        border-radius: 14px;
+      }
+
+      .header h1 {
+        font-size: 22px;
+      }
+
+      .summary-strip {
+        grid-template-columns: 1fr;
+      }
+
+      .card {
+        padding: 22px 18px;
+        border-radius: 14px;
+      }
+
+      .card h2 {
+        font-size: 19px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <div class="brand-row">
+        <span class="brand-badge"><span class="brand-dot"></span>八段锦 · 腕上跟练 / Ba Duan Jin</span>
+        <nav class="lang-nav" aria-label="Language navigation">
+          <a href="#zh">简体中文</a>
+          <a href="#en">English</a>
+        </nav>
+      </div>
+      <h1>隐私政策 · Privacy Policy</h1>
+      <p class="subtitle">完全离线运行于 Garmin 手表本地 · 不收集、不存储云端、不向第三方传输任何个人数据</p>
+    </header>
+
+    <section class="summary-strip" aria-label="Privacy highlights">
+      <div class="summary-item">
+        <span class="summary-label">100% 本地离线</span>
+        <div class="summary-title">无网络权限 · 零上传</div>
+        <p class="summary-desc">应用不请求网络通信权限，不会向开发者或任何第三方服务器发送数据。</p>
+      </div>
+      <div class="summary-item">
+        <span class="summary-label">按需记录</span>
+        <div class="summary-title">仅写入您的佳明活动</div>
+        <p class="summary-desc">仅在您练完主动点击「保存」时，才将瑜伽活动记录写入手表本地与您的 Garmin Connect。</p>
+      </div>
+      <div class="summary-item">
+        <span class="summary-label">零追踪</span>
+        <div class="summary-title">无账号 · 无广告 · 无埋点</div>
+        <p class="summary-desc">无需注册登录，不含任何统计分析工具、广告组件或第三方追踪服务。</p>
+      </div>
+    </section>
+
+    <!-- Chinese Section -->
+    <article class="card" id="zh" lang="zh-Hans">
+      <span class="section-tag">简体中文</span>
+      <h2>隐私政策</h2>
+      <p class="meta">适用应用：八段锦 · 腕上跟练（Garmin Connect IQ 手表应用，v1.1.0 及以上） · 生效日期：2026 年 12 月</p>
+
+      <div class="callout">
+        <strong>核心承诺：</strong>「八段锦 · 腕上跟练」完全在您的 Garmin 手表本地离线运行。我们<strong>不收集</strong>您的个人身份信息，<strong>不在云端存储</strong>任何练习数据，也<strong>不向开发者或任何第三方服务器传输</strong>任何数据。
+      </div>
+
+      <h3>1. 权限与设备数据的使用方式</h3>
+      <p>为提供腕上跟练与运动记录体验，本应用仅向手表系统申请以下两项本地权限，且所有读取与计算均在手表端实时完成：</p>
+      <ul>
+        <li><strong>心率与传感器权限（Sensor）：</strong>仅在您开启静坐、站桩或八段锦跟练期间，本地读取手表光学心率数据，用于屏幕底部实时显示心率与估算热量，以及练完总结页展示平均/最高心率与练前、练后静坐心率对比。</li>
+        <li><strong>运动活动记录权限（Fit）：</strong>仅在练习结束且您主动点击「保存」按钮后，将本次练习时长、心率、热量消耗及各段分圈写入您手表本地的标准瑜伽活动记录中。若您选择「放弃」，本次活动数据不会保存。保存后的记录仅按您本人的 Garmin Connect 系统同步设置管理，开发者无法访问。</li>
+      </ul>
+
+      <h3>2. 本地偏好与打卡记录</h3>
+      <p>您在应用内调整的呼吸节奏、每段时长、节拍振动、练前站桩选项以及连续练习天数，均仅保存在您手表本机的应用存储空间内，仅用于维持您的个性化体验。</p>
+
+      <h3>3. 不收集、不共享、不联网</h3>
+      <ul>
+        <li>本应用不申请网络通信权限，无法访问互联网。</li>
+        <li>不要求注册账号，不收集姓名、手机号、邮箱、位置信息或设备标识符。</li>
+        <li>不包含任何第三方分析统计、崩溃上报或广告追踪组件。</li>
+      </ul>
+
+      <h3>4. 您的数据控制与删除</h3>
+      <ul>
+        <li>每次练习结束时，您可自由选择「保存」或「放弃」本次活动记录。</li>
+        <li>已保存至 Garmin Connect 的运动记录，您可随时在 Garmin Connect 应用或网页端自行查看、导出或删除。</li>
+        <li>从手表卸载本应用后，手表本地保存的所有应用偏好设置与连续打卡天数将被系统一并清除。</li>
+      </ul>
+
+      <h3>5. 儿童隐私与政策更新</h3>
+      <p>本应用不针对 13 周岁以下儿童收集任何个人信息。如未来版本因功能变化需要更新本隐私政策，更新后的版本将在本页面发布并注明生效日期。</p>
+
+      <h3>6. 联系我们</h3>
+      <p>如您对本隐私政策或数据保护有任何疑问，欢迎通过以下邮箱联系开发者：</p>
+      <div class="contact-box">carmen.chen818@gmail.com</div>
+    </article>
+
+    <!-- English Section -->
+    <article class="card" id="en" lang="en">
+      <span class="section-tag">ENGLISH</span>
+      <h2>Privacy Policy</h2>
+      <p class="meta">App: Ba Duan Jin · Guided Qigong (Garmin Connect IQ Watch App, v1.1.0+) · Effective Date: December 2026</p>
+
+      <div class="callout">
+        <strong>Our Commitment:</strong> Ba Duan Jin · Guided Qigong runs 100% offline on your Garmin watch. We do <strong>not</strong> collect personal information, do <strong>not</strong> store your data on any cloud server, and do <strong>not</strong> transmit any data to the developer or any third party.
+      </div>
+
+      <h3>1. Permissions &amp; On-Device Data Usage</h3>
+      <p>To deliver guided Qigong sessions and workout summaries, the app requests only two on-watch permissions, with all processing performed locally on your device:</p>
+      <ul>
+        <li><strong>Heart Rate &amp; Sensor (Sensor):</strong> Read locally on your watch during seated meditation, Zhan Zhuang warm-up, and guided Qigong sessions to display real-time heart rate and estimated calories, and to show average/peak heart rate and pre- vs. post-session resting heart rate on the summary screen.</li>
+        <li><strong>Activity Recording (Fit):</strong> Used solely when you explicitly tap "Save" at the end of a practice session to write a standard Yoga activity (duration, heart rate, calories, and segment laps) into your watch's local activity storage. If you choose "Discard", no activity is saved. Saved activities sync exclusively to your own Garmin Connect account according to your Garmin settings; the developer has zero access to them.</li>
+      </ul>
+
+      <h3>2. Local Preferences &amp; Practice Streak</h3>
+      <p>Your chosen breathing pace, segment duration, haptic mode, warm-up stance settings, and daily practice streak are stored strictly locally on your watch to personalize your experience.</p>
+
+      <h3>3. Zero Collection, Zero Network, Zero Third Parties</h3>
+      <ul>
+        <li>The app does not request network or communication permissions and never connects to the internet.</li>
+        <li>No account registration, login, name, email, location, or device identifier is ever requested or collected.</li>
+        <li>No analytics, telemetry, advertising, or third-party tracking SDKs are included.</li>
+      </ul>
+
+      <h3>4. Your Control &amp; Data Deletion</h3>
+      <ul>
+        <li>At the end of every session, you may freely choose to Save or Discard the activity record.</li>
+        <li>Any saved Yoga activity can be viewed, exported, or permanently deleted anytime in Garmin Connect.</li>
+        <li>Uninstalling the app from your Garmin watch automatically removes all locally stored preferences and streak data.</li>
+      </ul>
+
+      <h3>5. Children's Privacy &amp; Policy Updates</h3>
+      <p>We do not knowingly collect any personal information from children under 13. If this policy is updated in future versions, the revised policy will be posted on this page with an updated effective date.</p>
+
+      <h3>6. Contact</h3>
+      <p>If you have any questions regarding this Privacy Policy or your privacy, please contact the developer at:</p>
+      <div class="contact-box">carmen.chen818@gmail.com</div>
+    </article>
+
+    <footer class="footer">
+      © 2026 八段锦 · 腕上跟练 (Ba Duan Jin · Guided Qigong) · All rights reserved.
+    </footer>
+  </main>
+</body>
+</html>
