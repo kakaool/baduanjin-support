@@ -340,6 +340,7 @@
       <p>为提供腕上跟练与运动记录体验，本应用仅向手表系统申请以下两项本地权限，且所有读取与计算均在手表端实时完成：</p>
       <ul>
         <li><strong>心率与传感器权限（Sensor）：</strong>仅在您开启静坐、站桩或八段锦跟练期间，本地读取手表光学心率数据，用于屏幕底部实时显示心率与估算热量，以及练完总结页展示平均/最高心率与练前、练后静坐心率对比。</li>
+        <li><strong>动作感应（同属 Sensor 权限，v1.3.0 起）：</strong>跟练期间，手表本地读取加速度传感器数据，用于判断动作幅度与呼吸节拍，在您停下时轻振提醒，并在总结页显示专注与节拍结果。原始动作数据即时计算后丢弃，不保存、不上传。您可在设置的「动作感应」中选择「关」，关闭后不再读取。</li>
         <li><strong>运动活动记录权限（Fit）：</strong>仅在练习结束且您主动点击「保存」按钮后，将本次练习时长、心率、热量消耗及各段分圈写入您手表本地的标准瑜伽活动记录中。若您选择「放弃」，本次活动数据不会保存。保存后的记录仅按您本人的 Garmin Connect 系统同步设置管理，开发者无法访问。</li>
       </ul>
 
@@ -382,6 +383,7 @@
       <p>To deliver guided Qigong sessions and workout summaries, the app requests only two on-watch permissions, with all processing performed locally on your device:</p>
       <ul>
         <li><strong>Heart Rate &amp; Sensor (Sensor):</strong> Read locally on your watch during seated meditation, Zhan Zhuang warm-up, and guided Qigong sessions to display real-time heart rate and estimated calories, and to show average/peak heart rate and pre- vs. post-session resting heart rate on the summary screen.</li>
+        <li><strong>Motion Sense (same Sensor permission, v1.3.0 and later):</strong> During guided practice, accelerometer data is read locally on your watch to gauge movement and breathing pace, to nudge you gently when you stop moving, and to show focus and pace results on the summary screen. Raw motion data is processed on the fly and discarded; it is never stored or uploaded. Set Motion Sense to Off in Settings and it is no longer read.</li>
         <li><strong>Activity Recording (Fit):</strong> Used solely when you explicitly tap "Save" at the end of a practice session to write a standard Yoga activity (duration, heart rate, calories, and segment laps) into your watch's local activity storage. If you choose "Discard", no activity is saved. Saved activities sync exclusively to your own Garmin Connect account according to your Garmin settings; the developer has zero access to them.</li>
       </ul>
 
